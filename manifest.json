@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Top or Bottom",
+  "short_name": "Top or Bottom",
+  "version": "0.2.0",
+  "minimum_chrome_version": "120",
+  "description": "Elegant one-click page navigation. Enable floating Up/Down buttons only on sites you choose.",
+  "action": {
+    "default_title": "Top or Bottom",
+    "default_popup": "popup/index.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "optional_host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ]
+}

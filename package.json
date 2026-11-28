@@ -1,0 +1,10 @@
+{
+  "name": "top-or-bottom-extension",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Top or Bottom, an opt-in scroll-navigation browser extension",
+  "scripts": {
+    "test": "node --test"
+  }
+}

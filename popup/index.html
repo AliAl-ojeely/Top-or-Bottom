@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Top or Bottom</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <img class="mark" src="../icons/icon128.png" width="38" height="38" alt="" aria-hidden="true" />
+      <div class="brand">Top <span>or</span> Bottom<span class="brand-dot" aria-hidden="true">.</span></div>
+      <button id="lang-button" class="lang-button" type="button" aria-label="Switch to Arabic">عربي</button>
+    </header>
+    <section class="summary" aria-labelledby="summary-title">
+      <div class="summary-copy"><h1 id="summary-title">Less scrolling.<br /><em>More exploring.</em></h1><p id="summary-body">Take the shortcut.</p></div>
+      <div class="mock-page" aria-hidden="true">
+        <div class="page-head"><i></i><i></i><i></i></div>
+        <div class="page-window"><div class="mock-lines"><b></b><span></span><span></span><span></span><b></b><span></span><span></span></div></div>
+        <div class="mock-arrows"><span id="mock-top">↑</span><span id="mock-bottom">↓</span></div>
+        <span class="spark spark-one">✦</span><span class="spark spark-two">✧</span>
+      </div>
+    </section>
+    <section class="site-card" aria-labelledby="site-hostname">
+      <div class="site-row"><span class="site-symbol" aria-hidden="true">◎</span><strong id="site-hostname" class="site-name">Checking active tab…</strong><span class="status-dot disabled" id="status-dot" role="img" aria-label="Disabled"></span></div>
+      <button id="site-toggle" type="button" class="site-toggle" disabled>Checking permission…</button>
+      <p id="site-hint" class="site-hint">Only on the websites you choose.</p>
+    </section>
+    <section class="settings-card" aria-label="Button settings" id="settings-section">
+      <div id="mode-label" class="field-label">Show these buttons</div>
+      <div class="choices three modes" role="group" aria-labelledby="mode-label">
+        <button class="choice" data-mode="top" type="button" aria-pressed="false"><span class="arrow" aria-hidden="true">↑</span><span id="mode-top">Top</span></button>
+        <button class="choice" data-mode="bottom" type="button" aria-pressed="false"><span class="arrow" aria-hidden="true">↓</span><span id="mode-bottom">Bottom</span></button>
+        <button class="choice active" data-mode="both" type="button" aria-pressed="true"><span class="arrow" aria-hidden="true">↕</span><span id="mode-both">Both</span></button>
+      </div>
+      <div class="settings-grid">
+        <div><div id="position-label" class="field-label">Page side</div><div class="choices two" role="group" aria-labelledby="position-label"><button class="choice" data-position="left" type="button" id="position-left">Left</button><button class="choice active" data-position="right" type="button" id="position-right">Right</button></div></div>
+        <div><div id="size-label" class="field-label">Button size</div><div class="choices three sizes" role="group" aria-labelledby="size-label"><button class="choice" data-size="small" type="button" id="size-small">S</button><button class="choice active" data-size="medium" type="button" id="size-medium">M</button><button class="choice" data-size="large" type="button" id="size-large">L</button></div></div>
+      </div>
+      <label class="toggle-row"><span id="smooth-title">Smooth scrolling</span><input id="smooth" type="checkbox" checked /><span class="track" aria-hidden="true"></span></label>
+    </section>
+    <footer class="footer"><span id="privacy-note">No tracking. Just shortcuts.</span><span>v0.2.0</span></footer>
+    <p class="feedback" id="feedback" aria-live="polite" role="status"></p>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
