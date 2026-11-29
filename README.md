@@ -13,6 +13,14 @@
 
 A playful browser extension for jumping to either end of a long page. The new design uses warm paper, amber and lavender, bold outlines, and tactile shadows. Your original black-arrow icon is preserved.
 
+## AI-generated development
+
+**This extension was built entirely with AI (100% AI-generated implementation), using ChatGPT Plus.** I supplied the original idea, requirements, prompts, design direction, feedback, hands-on testing, and release management. I did not hand-code the extension. The purpose was to turn a simple idea into a practical tool through prompt-driven development.
+
+## الشفافية في التطوير
+
+**تم بناء هذه الإضافة بالكامل (100%) بواسطة الذكاء الاصطناعي باستخدام ChatGPT Plus.** الفكرة وتحديد المتطلبات وتوجيه الـPrompts واختيار التصميم واختبار الإضافة ونشرها هي مسؤوليتي بصفتي صاحب المشروع. لم أكتب الكود يدويًا؛ كان الهدف بناء أداة بسيطة وعملية من خلال التطوير الموجّه بالأوامر.
+
 ## What changed
 
 - Entirely new cartoon interface, clearly distinct from Adhkari.
@@ -31,9 +39,7 @@ A playful browser extension for jumping to either end of a long page. The new de
   <img src="docs/screenshots/popup-ar.png" width="300" alt="Top or Bottom Arabic settings" />
 </p>
 
-![Floating controls on the local demo page](docs/screenshots/floating.png)
-
-<sub>Actual Chromium rendering of the project UI and demo page, with simulated extension APIs. Site approval is not simulated as a real browser permission prompt.</sub>
+<sub>Actual Chromium rendering of the popup UI, with simulated extension APIs. Site approval is not simulated as a real browser permission prompt.</sub>
 
 ## Releases
 
